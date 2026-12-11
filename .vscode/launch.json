@@ -5,7 +5,7 @@
       "name": "Debug hello",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/hello",
+      "program": "${workspaceFolder}/build/bin/rag",
       "args": [],
       "cwd": "${workspaceFolder}",
       "preLaunchTask": "build",

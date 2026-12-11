@@ -1,0 +1,10 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/katar/Documents/GitHub/random-asset-generator/build/bin",
+            "binaryPath": "/home/katar/Documents/GitHub/random-asset-generator/build/bin/rag",
+            "binaryArgs": []
+        }
+    ],
+    "makefile.buildLog": "build/build.log"
+}
